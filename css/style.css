@@ -1,0 +1,10 @@
+
+.completed {
+    text-decoration: line-through;
+    color: rgba(99, 94, 94, 0.326);
+    font-style: italic;
+}
+
+.list-group-item {
+    transition: 0.3s;
+}
